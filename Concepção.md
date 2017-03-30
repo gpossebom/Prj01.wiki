@@ -1,1 +1,3 @@
 O sistema DETCNH visa atender toda a demanda do órgão público Detran no controle total sobre as CNH's, sendo implantado em todas as unidades do Brasil, o sistema irá permitir o controle de pontos e multas de infratores, emissão de 1º e 2º via de CNH's, controle de validade para cada CNH, entre outras funcionalidades descritas nos diagramas. O sistema deverá ser em uma plataforma WEB, com controle de acesso de funcionários, conforme protótipo de telas abaixo.
+![](https://uploaddeimagens.com.br/imagens/pagina_inicial-png--4)
+![](https://uploaddeimagens.com.br/imagens/area_do_funcionario-png)
